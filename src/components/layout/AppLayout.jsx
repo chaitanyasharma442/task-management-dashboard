@@ -7,7 +7,9 @@ import { useTasks } from '../../hooks/useTasks';
 
 export function AppLayout() {
   const { storageWarning, dismissWarning } = useTasks();
-  const isModalRoute = Boolean(useMatch('/tasks/new') || useMatch('/tasks/:id'));
+  const isCreateRoute = Boolean(useMatch('/tasks/new'));
+  const isDetailRoute = Boolean(useMatch('/tasks/:id'));
+  const isModalRoute = isCreateRoute || isDetailRoute;
 
   return (
     <div className="app-shell">
