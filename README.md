@@ -76,8 +76,8 @@ Approximately 5–6 hours (architecture design, Context + Reducer global store, 
 - AI assistance (Gemini) was used to scaffold the modular folder structure, Zod validation schemas, accessibility attributes, and Vitest test cases. All generated code was reviewed, verified, and understood thoroughly.
 
 ## Screenshots
-### Desktop View
-![Desktop Screenshot](./screenshots/desktop.png)
+### Desktop View<img width="1886" height="887" alt="image" src="https://github.com/user-attachments/assets/67747d3a-6169-4ed8-b35c-a604639ca4cf" />
+
 
 ### Mobile View
 <img width="1059" height="2223" alt="mobile png" src="https://github.com/user-attachments/assets/6750c350-2ce8-489c-9a1a-d98de89a3af0" />
