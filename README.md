@@ -80,4 +80,5 @@ Approximately 5–6 hours (architecture design, Context + Reducer global store, 
 ![Desktop Screenshot](./screenshots/desktop.png)
 
 ### Mobile View
-![Mobile Screenshot](./screenshots/mobile.png)
+<img width="1059" height="2223" alt="mobile png" src="https://github.com/user-attachments/assets/6750c350-2ce8-489c-9a1a-d98de89a3af0" />
+
